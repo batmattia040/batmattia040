@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mattia Marino!
 
-### BSc in Computer Engineering | Member of Unical Reparto Corse
+### BSc Computer Engineering Student| Member of Unical Reparto Corse
 
 🚀 Space, rockets and space exploration | 🤖 AI and robotics | 🏎️ Cars  
 ♟️ Chess | 📚 Reading | 🌌 Physics | 🌐 Networks and telecommunications  
